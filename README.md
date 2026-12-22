@@ -4,7 +4,7 @@
 [![Task](https://img.shields.io/badge/task-binary_classification-0f766e)](#the-question)
 [![Status](https://img.shields.io/badge/status-experiments_pending-d97706)](#project-status)
 
-This repository contains the peer evaluation for **Practical Applications 1+2**. Both the repository structure and the 8-minute presentation have been designed to align with the official evaluation rubric (1–5 scale across 5 blocks).
+This repository contains the peer evaluation for **Practical Applications 1+2+3**. Both the repository structure and the 8-minute presentation have been designed to align with the official evaluation rubric (1–5 scale across 5 blocks).
 
 ### 1. Assessment Criteria Alignment
 The project addresses the core requirements across all five rubric blocks:
